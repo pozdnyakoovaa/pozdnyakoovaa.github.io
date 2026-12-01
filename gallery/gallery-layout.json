@@ -1,0 +1,675 @@
+{
+  "source": {
+    "fileKey": "rKeqNt8aqD4GPJCkc29lDk",
+    "node": "1:8296",
+    "width": 2600,
+    "height": 3076
+  },
+  "canvas": {
+    "width": 2184,
+    "height": 2924,
+    "originX": 208,
+    "originY": 152
+  },
+  "slots": [
+    {
+      "key": "gallery-1",
+      "figmaNode": "1:8313",
+      "x": 0,
+      "y": 0,
+      "width": 712,
+      "height": 536,
+      "radius": 0,
+      "media": {
+        "type": "slider",
+        "src": null,
+        "poster": null,
+        "duration": null,
+        "slides": [
+          {
+            "src": "media/web/9ba8cdd79a94fa3b.webp",
+            "width": 712,
+            "height": 536,
+            "alt": {
+              "ru": "Olimpbet KZ: оформление публикаций, вариант 1",
+              "en": "Olimpbet KZ social media designs, version 1"
+            },
+            "sourceFile": "Olimpbet-SMM-2.png",
+            "webSource": "media/Olimpbet-SMM-2.png"
+          },
+          {
+            "src": "media/web/a6b0fc68bb31010b.webp",
+            "width": 712,
+            "height": 536,
+            "alt": {
+              "ru": "Olimpbet KZ: оформление публикаций, вариант 2",
+              "en": "Olimpbet KZ social media designs, version 2"
+            },
+            "sourceFile": "Olimpbet-SMM-1.png",
+            "webSource": "media/Olimpbet-SMM-1.png"
+          }
+        ],
+        "alt": {
+          "ru": "Olimpbet KZ: оформление публикаций",
+          "en": "Olimpbet KZ social media designs"
+        }
+      },
+      "caption": {
+        "figmaNode": "1:8312",
+        "offsetX": 0,
+        "gap": 10,
+        "width": 712,
+        "text": {
+          "ru": "SMM-стиль Olimpbet KZ 2024",
+          "en": "Olimpbet KZ 2024 social media style"
+        }
+      }
+    },
+    {
+      "key": "gallery-2",
+      "figmaNode": "1:8309",
+      "x": 736,
+      "y": 192,
+      "width": 344,
+      "height": 344,
+      "radius": 0,
+      "media": {
+        "type": "image",
+        "src": "media/web/7dcfedeea19c06a2.webp",
+        "poster": null,
+        "duration": null,
+        "slides": [],
+        "alt": {
+          "ru": "Красный паттерн Olimpbet KZ",
+          "en": "Red Olimpbet KZ pattern"
+        },
+        "width": 800,
+        "height": 800,
+        "sourceFile": "Olimpbet-kz.png",
+        "webSource": "media/Olimpbet-kz.png"
+      },
+      "caption": {
+        "figmaNode": "1:8311",
+        "offsetX": 0,
+        "gap": 10,
+        "width": 344,
+        "text": {
+          "ru": "Рестайлинг Olimpbet KZ 2024",
+          "en": "Olimpbet KZ 2024 restyling"
+        }
+      }
+    },
+    {
+      "key": "gallery-3",
+      "figmaNode": "1:8316",
+      "x": 1104,
+      "y": 108,
+      "width": 344,
+      "height": 428,
+      "radius": 0,
+      "media": {
+        "type": "video",
+        "src": "media/barys.mp4",
+        "poster": "media/barys-poster.jpg",
+        "duration": 5,
+        "slides": [],
+        "alt": {
+          "ru": "Анимация «Барыс»",
+          "en": "Barys animation"
+        },
+        "sourceFile": "Барыс.mov",
+        "status": "ready",
+        "width": 720,
+        "height": 876
+      },
+      "caption": null
+    },
+    {
+      "key": "gallery-4",
+      "figmaNode": "1:8315",
+      "x": 1472,
+      "y": 0,
+      "width": 344,
+      "height": 536,
+      "radius": 0,
+      "media": {
+        "type": "image",
+        "src": "media/web/7d98aabf648d8eac.webp",
+        "poster": null,
+        "duration": null,
+        "slides": [],
+        "alt": {
+          "ru": "Оранжевый и жёлтый паттерн",
+          "en": "Orange and yellow pattern"
+        },
+        "width": 688,
+        "height": 1074,
+        "sourceFile": "Frame 74.png",
+        "webSource": "media/Frame 74.png"
+      },
+      "caption": null
+    },
+    {
+      "key": "gallery-5",
+      "figmaNode": "1:8314",
+      "x": 1840,
+      "y": 362,
+      "width": 344,
+      "height": 174,
+      "radius": 0,
+      "media": {
+        "type": "image",
+        "src": "media/web/0706f76902b906f7.webp",
+        "poster": null,
+        "duration": null,
+        "slides": [],
+        "alt": {
+          "ru": "Белый знак с тигром на чёрном фоне",
+          "en": "White tiger mark on a black background"
+        },
+        "width": 1017,
+        "height": 522,
+        "sourceFile": "Frame 73.png",
+        "webSource": "media/Frame 73.png"
+      },
+      "caption": null
+    },
+    {
+      "key": "gallery-6",
+      "figmaNode": "1:8307",
+      "x": 0,
+      "y": 825,
+      "width": 712,
+      "height": 342,
+      "radius": 0,
+      "media": {
+        "type": "slider",
+        "src": null,
+        "poster": null,
+        "duration": null,
+        "slides": [
+          {
+            "src": "media/web/63a749e8aadaf39e.webp",
+            "width": 1424,
+            "height": 684,
+            "alt": {
+              "ru": "Паттерны ФК «Балтика», вариант 1",
+              "en": "FC Baltika patterns, version 1"
+            },
+            "sourceFile": "Балтика-1.png",
+            "webSource": "media/Балтика-1.png"
+          },
+          {
+            "src": "media/web/d1b9be5585662941.webp",
+            "width": 1424,
+            "height": 684,
+            "alt": {
+              "ru": "Паттерны ФК «Балтика», вариант 2",
+              "en": "FC Baltika patterns, version 2"
+            },
+            "sourceFile": "Балтика-2.png",
+            "webSource": "media/Балтика-2.png"
+          }
+        ],
+        "alt": {
+          "ru": "Паттерны ФК «Балтика»",
+          "en": "FC Baltika patterns"
+        }
+      },
+      "caption": {
+        "figmaNode": "1:8301",
+        "offsetX": 0,
+        "gap": 10,
+        "width": 712,
+        "text": {
+          "ru": "Паттерны ФК «Балтика»",
+          "en": "FC Baltika patterns"
+        }
+      }
+    },
+    {
+      "key": "gallery-7",
+      "figmaNode": "1:8300",
+      "x": 736,
+      "y": 679,
+      "width": 344,
+      "height": 488,
+      "radius": 0,
+      "media": {
+        "type": "image",
+        "src": "media/web/a918d5307615474a.webp",
+        "poster": null,
+        "duration": null,
+        "slides": [],
+        "alt": {
+          "ru": "Постер «Ховрино» для Московского транспорта",
+          "en": "Khovrino poster for Moscow Transport"
+        },
+        "width": 1272,
+        "height": 1800,
+        "sourceFile": "Ховрино.png",
+        "webSource": "media/Ховрино.png"
+      },
+      "caption": {
+        "figmaNode": "1:8302",
+        "offsetX": 2,
+        "gap": 10,
+        "width": 342,
+        "text": {
+          "ru": "Постер «Московское метро»",
+          "en": "Moscow Metro poster"
+        }
+      }
+    },
+    {
+      "key": "gallery-8",
+      "figmaNode": "1:8306",
+      "x": 1104,
+      "y": 823,
+      "width": 344,
+      "height": 344,
+      "radius": 0,
+      "media": {
+        "type": "slider",
+        "src": null,
+        "poster": null,
+        "duration": null,
+        "slides": [
+          {
+            "src": "media/web/81d91c8abcee4502.webp",
+            "width": 500,
+            "height": 500,
+            "alt": {
+              "ru": "Афиши Chinese Party, Мэй-ли, вариант 1",
+              "en": "Chinese Party posters, MayLee, version 1"
+            },
+            "sourceFile": "Мэй-ли-1.png",
+            "webSource": "media/Мэй-ли-1.png"
+          },
+          {
+            "src": "media/web/49af30914d6a4a91.webp",
+            "width": 500,
+            "height": 500,
+            "alt": {
+              "ru": "Афиши Chinese Party, Мэй-ли, вариант 2",
+              "en": "Chinese Party posters, MayLee, version 2"
+            },
+            "sourceFile": "Мэй-ли-2.png",
+            "webSource": "media/Мэй-ли-2.png"
+          },
+          {
+            "src": "media/web/6ef14ae75fe05189.webp",
+            "width": 500,
+            "height": 500,
+            "alt": {
+              "ru": "Афиши Chinese Party, Мэй-ли, вариант 3",
+              "en": "Chinese Party posters, MayLee, version 3"
+            },
+            "sourceFile": "Мэй-ли-3.png",
+            "webSource": "media/Мэй-ли-3.png"
+          }
+        ],
+        "alt": {
+          "ru": "Афиши Chinese Party, Мэй-ли",
+          "en": "Chinese Party posters, MayLee"
+        }
+      },
+      "caption": null
+    },
+    {
+      "key": "gallery-9",
+      "figmaNode": "1:8304",
+      "x": 1472,
+      "y": 1007,
+      "width": 160,
+      "height": 160,
+      "radius": 0,
+      "media": {
+        "type": "image",
+        "src": "media/web/cf0a5334918de6f0.webp",
+        "poster": null,
+        "duration": null,
+        "slides": [],
+        "alt": {
+          "ru": "Монограмма Castle Studio",
+          "en": "Castle Studio monogram"
+        },
+        "width": 500,
+        "height": 500,
+        "sourceFile": "Castle-Studio.png",
+        "webSource": "media/Castle-Studio.png"
+      },
+      "caption": null
+    },
+    {
+      "key": "gallery-10",
+      "figmaNode": "1:8305",
+      "x": 1656,
+      "y": 942,
+      "width": 528,
+      "height": 225,
+      "radius": 0,
+      "media": {
+        "type": "image",
+        "src": "media/web/e093e20fbda3df7d.webp",
+        "poster": null,
+        "duration": null,
+        "slides": [],
+        "alt": {
+          "ru": "Бирюзовый и чёрный паттерн Primera",
+          "en": "Turquoise and black Primera pattern"
+        },
+        "width": 1054,
+        "height": 456,
+        "sourceFile": "Primera.png",
+        "webSource": "media/Primera.png"
+      },
+      "caption": {
+        "figmaNode": "1:8303",
+        "offsetX": 0,
+        "gap": 10,
+        "width": 528,
+        "text": {
+          "ru": "Паттерны Primera",
+          "en": "Primera patterns"
+        }
+      }
+    },
+    {
+      "key": "gallery-11",
+      "figmaNode": "1:8319",
+      "x": 0,
+      "y": 1442,
+      "width": 344,
+      "height": 506,
+      "radius": 0,
+      "media": {
+        "type": "image",
+        "src": "media/web/561289ea44e46594.webp",
+        "poster": null,
+        "duration": null,
+        "slides": [],
+        "alt": {
+          "ru": "Календарный лист с нотами и клавиатурой",
+          "en": "Calendar page with musical notation and a keyboard"
+        },
+        "width": 1187,
+        "height": 1751,
+        "sourceFile": "числнничек.png",
+        "webSource": "media/числнничек.png"
+      },
+      "caption": null
+    },
+    {
+      "key": "gallery-12",
+      "figmaNode": "1:8323",
+      "x": 368,
+      "y": 1310,
+      "width": 712,
+      "height": 638,
+      "radius": 0,
+      "media": {
+        "type": "slider",
+        "src": null,
+        "poster": null,
+        "duration": null,
+        "slides": [
+          {
+            "src": "media/web/76fbccad6a16e78d.webp",
+            "width": 712,
+            "height": 638,
+            "sourceFile": "KHL-SMM-1.jpg",
+            "alt": {
+              "ru": "Стиль оформления SMM КХЛ 3×3, 1",
+              "en": "KHL 3×3 social media style, 1"
+            },
+            "webSource": "media/KHL-SMM-1.jpg"
+          },
+          {
+            "src": "media/web/e5348179fc61959e.webp",
+            "width": 712,
+            "height": 638,
+            "sourceFile": "KHL-SMM-2.jpg",
+            "alt": {
+              "ru": "Стиль оформления SMM КХЛ 3×3, 2",
+              "en": "KHL 3×3 social media style, 2"
+            },
+            "webSource": "media/KHL-SMM-2.jpg"
+          },
+          {
+            "src": "media/web/20ef9ba3c25382fc.webp",
+            "width": 712,
+            "height": 638,
+            "sourceFile": "KHL-SMM-3.jpg",
+            "alt": {
+              "ru": "Стиль оформления SMM КХЛ 3×3, 3",
+              "en": "KHL 3×3 social media style, 3"
+            },
+            "webSource": "media/KHL-SMM-3.jpg"
+          }
+        ],
+        "alt": {
+          "ru": "Стиль оформления SMM КХЛ 3×3",
+          "en": "KHL 3×3 social media style"
+        }
+      },
+      "caption": {
+        "figmaNode": "1:8321",
+        "offsetX": 0,
+        "gap": 10,
+        "width": 712,
+        "text": {
+          "ru": "SMM-стиль КХЛ 3×3",
+          "en": "KHL 3×3 social media style"
+        }
+      }
+    },
+    {
+      "key": "gallery-13",
+      "figmaNode": "1:8318",
+      "x": 1104,
+      "y": 1483,
+      "width": 344,
+      "height": 465,
+      "radius": 0,
+      "media": {
+        "type": "slider",
+        "src": null,
+        "poster": null,
+        "duration": null,
+        "slides": [
+          {
+            "src": "media/web/1fc96f8735dd26d1.webp",
+            "width": 1191,
+            "height": 1612,
+            "sourceFile": "живопись.png",
+            "alt": {
+              "ru": "Натюрморт с гипсовой фигурой, кувшином и фруктами",
+              "en": "Still life with a plaster figure, jug and fruit"
+            },
+            "webSource": "media/живопись.png"
+          },
+          {
+            "src": "media/web/59e0165d512b4adc.webp",
+            "width": 688,
+            "height": 917,
+            "sourceFile": "IMG_7327.jpg",
+            "alt": {
+              "ru": "Этюд с драпировкой",
+              "en": "Painted drapery study"
+            },
+            "webSource": "media/IMG_7327.jpg"
+          },
+          {
+            "src": "media/web/e8803c1c8bfee657.webp",
+            "width": 688,
+            "height": 917,
+            "sourceFile": "IMG_7360 1.jpg",
+            "alt": {
+              "ru": "Живописный пейзаж с деревьями и зданием",
+              "en": "Painted landscape with trees and a building"
+            },
+            "webSource": "media/IMG_7360 1.jpg"
+          }
+        ],
+        "alt": {
+          "ru": "Живопись",
+          "en": "Paintings"
+        }
+      },
+      "caption": null
+    },
+    {
+      "key": "gallery-14",
+      "figmaNode": "1:8322",
+      "x": 1472,
+      "y": 1618,
+      "width": 712,
+      "height": 330,
+      "radius": 0,
+      "media": {
+        "type": "image",
+        "src": "media/web/78b8e34eeea8b936.webp",
+        "poster": null,
+        "duration": null,
+        "slides": [],
+        "alt": {
+          "ru": "Графика Ascreen: чёрный логотип с красным паттерном",
+          "en": "Ascreen graphic: black logo with a red pattern"
+        },
+        "width": 1416,
+        "height": 660,
+        "sourceFile": "Ascreen.png",
+        "webSource": "media/Ascreen.png"
+      },
+      "caption": {
+        "figmaNode": "1:8320",
+        "offsetX": 0,
+        "gap": 10,
+        "width": 712,
+        "text": {
+          "ru": "Мерч Ascreen",
+          "en": "Ascreen merchandise"
+        }
+      }
+    },
+    {
+      "key": "gallery-15",
+      "figmaNode": "1:8297",
+      "x": 0,
+      "y": 2296,
+      "width": 344,
+      "height": 253,
+      "radius": 0,
+      "media": {
+        "type": "image",
+        "src": "media/web/25659ba4477dc2af.webp",
+        "poster": null,
+        "duration": null,
+        "slides": [],
+        "alt": {
+          "ru": "Натюрморт с бутылкой и гипсовой головой",
+          "en": "Still life with a bottle and a plaster head"
+        },
+        "width": 1632,
+        "height": 1213,
+        "sourceFile": "картинка-1.png",
+        "webSource": "media/картинка-1.png"
+      },
+      "caption": null
+    },
+    {
+      "key": "gallery-16",
+      "figmaNode": "1:8298",
+      "x": 1657,
+      "y": 2296,
+      "width": 344,
+      "height": 476,
+      "radius": 0,
+      "media": {
+        "type": "image",
+        "src": "media/web/d432019ac1509b42.webp",
+        "poster": null,
+        "duration": null,
+        "slides": [],
+        "alt": {
+          "ru": "Рисунок стоящей фигуры карандашом",
+          "en": "Pencil drawing of a standing figure"
+        },
+        "width": 1633,
+        "height": 2117,
+        "sourceFile": "картинка-2.png",
+        "webSource": "media/картинка-2.png"
+      },
+      "caption": null
+    }
+  ],
+  "unresolved": [
+    {
+      "slot": "gallery-5",
+      "status": "caption-not-approved",
+      "clean": "логотип Arena Play",
+      "preview": "логотип Castle Studio",
+      "actualMedia": "Frame 73.png",
+      "note": "Castle-Studio.png is square and assigned to gallery-9; do not reuse its name for the tiger mark."
+    },
+    {
+      "slot": "gallery-11",
+      "status": "draft-caption",
+      "preview": "Числинничек 20??",
+      "actualMedia": "числнничек.png",
+      "caption": null
+    },
+    {
+      "slot": "gallery-9",
+      "status": "draft-caption",
+      "preview": "000",
+      "actualMedia": "Castle-Studio.png",
+      "caption": null
+    },
+    {
+      "slot": "gallery-13",
+      "status": "draft-caption",
+      "preview": "000",
+      "actualMedia": "живопись.png",
+      "caption": null
+    }
+  ],
+  "decisions": [
+    {
+      "source": "Owner reply in chat",
+      "slots": [
+        "gallery-15",
+        "gallery-16"
+      ],
+      "decision": "картинка-1.png and картинка-2.png remain separate works."
+    },
+    {
+      "source": "Owner reply in chat",
+      "slot": "gallery-3",
+      "decision": "Барыс.mov goes in the vertical frame of the first row."
+    },
+    {
+      "source": "Owner instruction in chat",
+      "decision": "Numbered files sharing a project name form sliders, in numeric order; exception: картинка-1/2."
+    },
+    {
+      "source": "Owner screenshot and request, 2026-11-22",
+      "slots": [
+        "gallery-9",
+        "gallery-10"
+      ],
+      "decision": "Castle Studio: one column (160×160), x=1680, y=1159. Primera: three columns (528×225), x=1864, y=1094. Both bottom edges remain at y=1319 in source coordinates; overrides supersede clean Figma for these two slots."
+    },
+    {
+      "source": "Owner files, 2026-11-23",
+      "slot": "gallery-12",
+      "decision": "KHL-SMM-1.jpg, KHL-SMM-2.jpg, KHL-SMM-3.jpg: slider in numeric order; existing geometry and bilingual caption retained."
+    },
+    {
+      "source": "Owner request, 2026-11-23",
+      "slot": "gallery-13",
+      "decision": "Keep existing painting first, then IMG_7327.jpg and IMG_7360 1.jpg; convert the frame immediately right of KHL 3x3 to a three-image slider."
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "ru": {
+    "locale": "ru",
+    "hero": {
+      "name": "Надежда Позднякова",
+      "title": "Дизайнер бренда и коммуникаций",
+      "tags": [
+        [
+          "Брендинг",
+          "Мерч",
+          "Визуальные системы"
+        ],
+        [
+          "Соцсети",
+          "Исследования и стратегия",
+          "Гайдлайны"
+        ],
+        [
+          "Коммуникации",
+          "Иллюстрации"
+        ]
+      ]
+    },
+    "labels": {
+      "description": "Описание",
+      "role": "Роль"
+    },
+    "cases": [
+      {
+        "id": "khl",
+        "year": "2026",
+        "title": "Рестайлинг КХЛ",
+        "categories": [
+          "Айдентика",
+          "Паттерны",
+          "Кобрендинг",
+          "Графические системы"
+        ],
+        "context": "В составе команды Quberten",
+        "description": "Развитие визуального языка КХЛ для партнёрских и внутренних коммуникаций. Основой системы стал графический модуль, который объединяет логотипы и разные направления лиги в единый визуальный язык.",
+        "role": [
+          "Проведён сравнительный аудит визуальных систем спортивных лиг.",
+          "Разработан графический модуль и определены правила его применения в кобрендинге и адаптации под клубные цвета.",
+          "Созданы паттерны, аккредитации и материалы внутренней полиграфии."
+        ],
+        "outcome": "Модуль используется в названиях рубрик, кобрендинге, на сайте и в цифровых коммуникациях."
+      },
+      {
+        "id": "broadcast",
+        "year": "2026",
+        "title": "Система графики трансляций КХЛ",
+        "categories": [
+          "Визуальные системы",
+          "Информационный дизайн"
+        ],
+        "context": "В составе команды Quberten",
+        "description": "Система эфирной графики для 22 клубов КХЛ охватывает более 50 сценариев — от счёта матча до статистики и титров. Структура макетов учитывает клубные палитры, особенности русского и английского языков и разную длину текста.",
+        "role": [
+          "Спроектированы структура интерфейса и иерархия данных для разных сценариев трансляции.",
+          "Определены правила адаптации макетов под клубные цвета, два языка и нестандартную длину текста.",
+          "Подготовлены гайдлайн и комплект дизайн-файлов для передачи внешней команде разработки."
+        ],
+        "outcome": "Моушн-графика реализована внешней командой и используется в телетрансляциях КХЛ."
+      },
+      {
+        "id": "jogel",
+        "year": "2025",
+        "title": "Коллекция мерча Jogel × Андрей Кириленко",
+        "categories": [
+          "Мерч",
+          "Паттерны",
+          "Графика для одежды"
+        ],
+        "context": "В составе команды Quberten",
+        "description": "Графическая система для персональной коллекции Jogel × Андрей Кириленко. Принты, слоганы и маркировка развивают общую концепцию с индустриальным и технологичным характером и объединяют одежду, аксессуары и детали отделки в целостную коллекцию.",
+        "role": [
+          "Сформировано графическое направление коллекции: разработаны принты и слоганы, определяющие её визуальный характер.",
+          "Графика адаптирована для разных предметов одежды и аксессуаров с сохранением единого визуального языка коллекции.",
+          "Разработаны бирки, маркировка и дополнительные элементы отделки, которые дополняют основные принты и связывают детали коллекции."
+        ],
+        "outcome": "Коллекция произведена и выпущена в продажу."
+      },
+      {
+        "id": "museum",
+        "year": "2024",
+        "title": "Иллюстрации и пиктограммы для «Щелыково»",
+        "categories": [
+          "Иллюстрации",
+          "Пиктограммы"
+        ],
+        "context": "Учебный проект",
+        "description": "Иллюстрации и навигационные пиктограммы для музея-заповедника «Щелыково» — дома-музея А. Н. Островского в Костромской области. Визуальное направление опирается на палитру местности и характерную архитектуру заповедника.",
+        "role": [
+          "Разработана серия иллюстраций с учётом палитры местности и архитектурных особенностей заповедника.",
+          "Навигационные пиктограммы выстроены по единой сетке: согласованы пропорции и характер линий."
+        ],
+        "outcome": null
+      }
+    ],
+    "galleryProjects": [
+      {
+        "id": "olimpbet",
+        "title": "Olimpbet Kazakhstan",
+        "description": "Развитие айдентики и SMM-графики: доработка знака, паттерны и шаблоны для русского и казахского языков."
+      },
+      {
+        "id": "khl3x3",
+        "title": "КХЛ 3×3",
+        "description": "SMM-система на основе готовой айдентики: матчевые данные, статистика и равнозначное присутствие двух титульных партнёров."
+      }
+    ]
+  },
+  "en": {
+    "locale": "en",
+    "hero": {
+      "name": "Nadezhda Pozdnyakova",
+      "title": "Brand & Communication Designer",
+      "tags": [
+        [
+          "Branding",
+          "Merch",
+          "Visual Systems"
+        ],
+        [
+          "Social Media",
+          "Research and Strategy",
+          "Guidelines"
+        ],
+        [
+          "Communications",
+          "Illustrations"
+        ]
+      ]
+    },
+    "labels": {
+      "description": "Overview",
+      "role": "My role"
+    },
+    "cases": [
+      {
+        "id": "khl",
+        "year": "2026",
+        "title": "KHL visual identity refresh",
+        "categories": [
+          "Brand Identity",
+          "Patterns",
+          "Co-branding",
+          "Graphic Systems"
+        ],
+        "context": "Created with the Quberten team",
+        "description": "An evolution of the KHL visual language for partner and internal communications. A graphic module forms the basis of the system, bringing logos and the league’s different activities into a shared visual language.",
+        "role": [
+          "Conducted a comparative audit of sports league visual systems.",
+          "Developed a graphic module and defined rules for its use in co-branding and adaptations for club colours.",
+          "Designed patterns, accreditation passes and internal print materials."
+        ],
+        "outcome": "The module is used in content series titles, co-branding, the website and digital communications."
+      },
+      {
+        "id": "broadcast",
+        "year": "2026",
+        "title": "KHL broadcast graphics system",
+        "categories": [
+          "Visual Systems",
+          "Information Design"
+        ],
+        "context": "Created with the Quberten team",
+        "description": "A broadcast graphics system for 22 KHL clubs covering more than 50 on-air scenarios, from match scores to statistics and lower thirds. The layout structure accommodates club colours, the characteristics of Russian and English, and variable text lengths.",
+        "role": [
+          "Designed the interface structure and information hierarchy for different broadcast scenarios.",
+          "Defined layout adaptation rules for club colours, two languages and variable text lengths.",
+          "Prepared guidelines and a complete set of design files for handover to an external development team."
+        ],
+        "outcome": "The motion graphics were implemented by an external team and are used in KHL broadcasts."
+      },
+      {
+        "id": "jogel",
+        "year": "2025",
+        "title": "Jogel × Andrei Kirilenko Merchandise Collection",
+        "categories": [
+          "Merchandise",
+          "Patterns",
+          "Apparel Graphics"
+        ],
+        "context": "Created with the Quberten team",
+        "description": "A graphic system for the Jogel × Andrei Kirilenko signature collection. Prints, slogans and labels develop a shared concept with an industrial and technological character, bringing garments, accessories and trim details together as a cohesive collection.",
+        "role": [
+          "Established the collection’s graphic direction, developing the prints and slogans that define its visual character.",
+          "Adapted the graphics across different garments and accessories while maintaining a consistent visual language throughout the collection.",
+          "Designed tags, labels and additional trim details that complement the main prints and connect the collection’s individual elements."
+        ],
+        "outcome": "The collection was manufactured and released for sale."
+      },
+      {
+        "id": "museum",
+        "year": "2024",
+        "title": "Illustrations & Pictograms for Shchelykovo",
+        "categories": [
+          "Illustration",
+          "Pictograms"
+        ],
+        "context": "Student project",
+        "description": "Illustrations and wayfinding pictograms for the Shchelykovo Museum Reserve, the house museum of A. N. Ostrovsky in the Kostroma region. The visual direction draws on the local colour palette and the reserve’s distinctive architecture.",
+        "role": [
+          "Developed an illustration series informed by the local colour palette and the reserve’s architectural features.",
+          "Built the wayfinding pictograms on a shared grid, aligning their proportions and line treatment."
+        ],
+        "outcome": null
+      }
+    ],
+    "galleryProjects": [
+      {
+        "id": "olimpbet",
+        "title": "Olimpbet Kazakhstan",
+        "description": "Brand identity development and social media graphics: mark refinement, patterns and templates in Russian and Kazakh."
+      },
+      {
+        "id": "khl3x3",
+        "title": "KHL 3×3",
+        "description": "A social media system built on an existing identity, combining match data, statistics and equal visibility for two title partners."
+      }
+    ]
+  }
+}
