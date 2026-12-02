@@ -1,6 +1,19 @@
 const source = new URL('.', import.meta.url);
 const copy = await fetch(new URL('copy.json', source)).then(r => {if(!r.ok) throw new Error('Header copy unavailable'); return r.json();});
 let lang = 'ru';
+const languageStorageKey = 'portfolio-language';
+function preferredLanguage(){
+ try {
+  const saved=localStorage.getItem(languageStorageKey);
+  if(saved==='ru'||saved==='en')return saved;
+ } catch {}
+ const preferences=navigator.languages?.length?navigator.languages:[navigator.language];
+ for(const preference of preferences){
+  const code=String(preference||'').toLowerCase().split(/[-_]/)[0];
+  if(code==='ru'||code==='en')return code;
+ }
+ return 'en';
+}
 const resumeVersions = { ru: '5fd0ee3f6c44', en: '2b847cba710c' };
 const resumeFiles = { ru: 'Pozdnyakova-CV-2026-Ru.pdf', en: 'Pozdnyakova-CV-2026-Eng.pdf' };
 const ui = {
@@ -113,7 +126,7 @@ header.addEventListener('click',event=>{
  const cv=event.target.closest('[data-contact=cv]');
  if(cv&&!cv.hasAttribute('href')){event.preventDefault();notify(ui[lang].contact);}
  if(event.target.closest('.ph-intro')){event.preventDefault();window.scrollTo({top:0,behavior:'smooth'});}
- const button=event.target.closest('[data-lang]');if(button) setLanguage(button.dataset.lang);
+ const button=event.target.closest('[data-lang]');if(button) setLanguage(button.dataset.lang,true);
 });
 header.addEventListener('keydown',event=>{
  const cv=event.target.closest('[data-contact=cv]');
@@ -121,8 +134,9 @@ header.addEventListener('keydown',event=>{
   event.preventDefault();notify(ui[lang].contact);
  }
 });
-function setLanguage(next){
- if(next===lang)return;
+function setLanguage(next,remember=false){
+ if(next!=='ru'&&next!=='en')return;
+ if(next===lang){if(remember){try{localStorage.setItem(languageStorageKey,next);}catch{}}return;}
  // Preserve the exact viewport position relative to the current semantic block.
  const blocks=[...document.querySelectorAll('.hero,.project,#gallery,#fortune')];
  const anchor=blocks.filter(n=>n.getBoundingClientRect().top<=header.getBoundingClientRect().height+25).at(-1)||blocks[0];
@@ -146,6 +160,7 @@ function setLanguage(next){
   article.querySelectorAll('.role-list li').forEach((n,i)=>n.textContent=item.role[i]);
  }
  header.querySelectorAll('[data-lang]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.lang===lang)));
+ if(remember){try{localStorage.setItem(languageStorageKey,lang);}catch{}}
  updateClock();updateLabels();metrics();if(anchor)window.scrollBy(0,anchor.getBoundingClientRect().top-offset);update();
 }
 let queued=false;
@@ -165,4 +180,4 @@ function updateClock(){
   return period;
  }));
 }
-updateClock();updateClockBackdrop();setInterval(()=>{updateClock();updateClockBackdrop();},1000*30);
+updateClock();setLanguage(preferredLanguage());updateClockBackdrop();setInterval(()=>{updateClock();updateClockBackdrop();},1000*30);
